@@ -1,0 +1,6 @@
+{
+  "name": "ВИТЕБСК: 03:14",
+  "description": "Психологический 3D survival-хоррор от первого лица в ретро-стиле PS2/GoldSrc по мотивам ночного Витебска: станция Лучёса, Три штыка, Ратуша и слияние Двины и Витьбы.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
